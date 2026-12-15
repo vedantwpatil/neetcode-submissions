@@ -10,6 +10,8 @@
 
 Primary goal is to complete the NeetCode 250 and then consider the additional courses offered. Upon the completion I aim to continue solving leetcode style problems, my neetcode website/account will where I start my attempts and then will sync my submission over to leetcode so for the submissions of the neetcode 250 problems the accuracy reported by leetcode will be unrealistically high.
 
+The way that I'm planning on doing doing this is by doing 3 passes. First pass is all of the easy and medium problems from neetcode 150. Second pass is doing all the hard problems from every category in order. Third pass is completing the remaining 100 problems left from the neetcode 250. While doing this weekdays will be days where I aim to solve one leetcode problem from that specific pass and weekends will be where I look to resolve 3-4 problems (2-3 during Pass 2) using `quiz.sh`, which mixes problems first solved in the last 14 days with older random ones
+
 ---
 
 ## How GitHub Sync works
